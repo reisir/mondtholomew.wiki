@@ -28,8 +28,6 @@ MainColor=25,25,25
 AccentColor=250,126,255
 ```
 
-To find the color code for a color you want, use an online [color picker](https://goo.gl/search/color+picker).
-
 # Applying the changes
 
 Once you're done with changing the values, save the file (`ctrl + S`) and refresh Mondtholomew. This loads the new variables to all of the Mondtholomew skins.
