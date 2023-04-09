@@ -1,0 +1,30 @@
+How to make the most common changes to Mondtholomew. See the [changing settings](https://github.com/reisir/mondtholomew/wiki/Changing-settings) guide to see how to access and change Mondtholomews settings.
+
+## Changing the clock font
+
+If you just installed Mondtholomew, you can right click the clock and choose the last option. This is a one-time-use option.
+
+![image](https://user-images.githubusercontent.com/93496808/230788307-a3531026-c70d-42a3-b98e-678ab30189f1.png)
+
+## Changing the colors
+
+Change `MainColor` and `AccentColor` in the variables file to an RGB color code. You can find the codes with a [color picker](https://goo.gl/search/color+picker).
+
+## 12h time
+
+The time format is determined by `MeasureTimeFormat`.
+
+![format](https://user-images.githubusercontent.com/93496808/230795487-4cdfc298-15cc-4284-89db-c40a9c3f41a2.png)
+
+12h time format example:
+
+```ini
+MeasureTimeFormat=- %I : %M %p -
+```
+
+## Changing the clock language
+
+Change the `LanguageCode` from `Local` to any of the [valid locale codes](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c) to force the clock to use another language. `en-US` is American English.
+
+Note: the included fonts don't have great support for characters outside of the latin alphabet.
+
