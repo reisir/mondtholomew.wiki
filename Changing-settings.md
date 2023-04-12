@@ -33,3 +33,9 @@ AccentColor=250,126,255
 Once you're done with changing the values, save the file (`ctrl + S`) and refresh Mondtholomew. This loads the new variables to all of the Mondtholomew skins.
 
 ![image](https://user-images.githubusercontent.com/93496808/230788546-08b0efb3-7ff2-4664-950c-172f72d378d4.png)
+
+# Common changes
+
+See [common variables](https://github.com/reisir/mondtholomew/wiki/Common-variables) for commonly made changes and examples.
+
+
