@@ -18,3 +18,7 @@ Right click any Mondtholomew skin and choose "Edit variables"
 
 Scroll down to the WEATHER section and change the `WeatherUnits=m` from `m` to `e`
 
+Save the variables file (`ctrl + S`)
+
+Right click any Mondtholomew skin and choose "Refresh Mondtholomew"
+
