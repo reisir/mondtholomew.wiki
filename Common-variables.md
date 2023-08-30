@@ -28,3 +28,23 @@ Change the `LanguageCode` from `Local` to any of the [valid locale codes](https:
 
 Note: the included fonts don't have great support for characters outside of the latin alphabet.
 
+## Removing parts of the clock
+
+The settings file has the format codes for each of the lines of the clock. 
+
+```ini
+MeasureTimeFormat=- %H : %M -
+MeasureDateFormat=%d %B, %Y
+MeasureDayFormat=%A
+```
+
+If for example you wanted to remove the time and date and only leave the day visible, change the corresponding formats to `" "`. 
+
+```ini
+MeasureTimeFormat=" "
+MeasureDateFormat=" "
+MeasureDayFormat=%A
+```
+
+You need to use specifically `" "` not `""` or ` ` because Rainmeter treats the last two as empty values. And empty values make the Time measures use the default format of `%H:%M:%S`. So if you want the format to be empty, use `" "`
+
