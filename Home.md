@@ -11,3 +11,8 @@ Use the sidebar to navigate topics
 ![image](https://user-images.githubusercontent.com/93496808/210018027-e1c0f16d-037f-4bc4-bf13-7f05090c9b93.png)
 
 3. Run the .rmskin installer
+
+# Deactivating parts of Mondtholomew
+
+Read the [Using Rainmeter guide](https://docs.rainmeter.net/manual/getting-started/using-rainmeter/).
+
