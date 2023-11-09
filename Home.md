@@ -16,3 +16,7 @@ Use the sidebar to navigate topics
 
 Read the [Using Rainmeter guide](https://docs.rainmeter.net/manual/getting-started/using-rainmeter/).
 
+# Using Mondtholomew
+
+Please refer to the sidebar on the right for more wiki articles.
+
