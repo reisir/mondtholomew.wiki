@@ -48,4 +48,23 @@ Read the [Changing settings](https://github.com/reisir/mondtholomew/wiki/Changin
 
 Please refer to the [Home](https://github.com/reisir/mondtholomew/wiki) page of the wiki.
 
+# How do I get get help with Mondtholomew?
+
+Please first read this wiki. If the answer is not found or your issue is related to Rainmeter itself, join the [Rainmeter discord](https://discord.gg/rainmeter) and ask in the #help channel. I would prefer if you used this method of getting help, instead of opening an issue here on GitHub. 
+
+# How do I report a bug?
+
+Open an issue here on GitHub and describe the bug and the steps to reproduce it.
+
+# How do I make a feature request?
+
+Open an issue here on GitHub and describe the way you would want the feature to function and the reason why it should be added (eg. why it's useful).
+
+# How can I contribute to Mondtholomew?
+
+You may fork Mondtholomew, develop it and make a Pull Request. I'm willing to pull improvements, fixes and features but if you're adding new stuff, it would be better for both of us if you first made a feature request explaining what you intend to do.
+
+# How do I take down Mondtholomew because it's infringing on my copyright?
+
+Fix your damn skin.
 
