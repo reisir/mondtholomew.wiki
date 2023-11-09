@@ -1,10 +1,10 @@
-How to make the most common changes to Mondtholomew. See the [changing settings](https://github.com/reisir/mondtholomew/wiki/Changing-settings) guide to see how to access and change Mondtholomews settings.
-
 ## Changing the clock font
 
 If you just installed Mondtholomew, you can right click the clock and choose the last option. This is a one-time-use option.
 
 ![image](https://user-images.githubusercontent.com/93496808/230788307-a3531026-c70d-42a3-b98e-678ab30189f1.png)
+
+The variable ClockFont can be changed back to Quicksand to revert this. You may use any font.
 
 ## Changing the colors
 
@@ -22,6 +22,8 @@ The time format is determined by `MeasureTimeFormat`.
 MeasureTimeFormat=- %I : %M %p -
 ```
 
+You can read more about the available Formats in the [Rainmeter manual](https://docs.rainmeter.net/manual/measures/time/#Format)
+
 ## Changing the clock language
 
 Change the `LanguageCode` from `Local` to any of the [valid locale codes](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c) to force the clock to use another language. `en-US` is American English.
@@ -38,7 +40,7 @@ MeasureDateFormat=%d %B, %Y
 MeasureDayFormat=%A
 ```
 
-If for example you wanted to remove the time and date and only leave the day visible, change the corresponding formats to `" "`. 
+If for example you wanted to remove the time and date and only leave the day visible, change the corresponding formats to `" "`.
 
 ```ini
 MeasureTimeFormat=" "
