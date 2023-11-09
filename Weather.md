@@ -1,4 +1,6 @@
-How to change the weather location in Mondtholomew. Make sure Mondtholomew\Weather is loaded.
+# My weather isn't working??
+
+Unfortunately Weather.com blocked some countries from accessing their services. The only fix is to wait for Weather.com to stop geoblocking or using another weather service, which would be hard to implement.
 
 # Changing location
 
