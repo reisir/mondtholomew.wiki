@@ -24,7 +24,7 @@ mond install reisir/mondtholomew
 
 5. Click install.
 
-If double clicking the .rmskin file prompts you to select a program to open it with, you have either not installer Rainmeter (start from the beginning) or you installed Rainmeter in portable mode. Portable mode is for experienced users and is not recommended. You should remove the portable install and install Rainmeter in normal mode. If you insist on using portable mode, you can install .rmskin packages by drag n dropping them onto SkinInstaller.exe found in the Rainmeter install directory. You may also choose that program in the Windows "open with" dialogue.
+If double clicking the .rmskin file prompts you to select a program to open it with, you have either not installed Rainmeter (start from the beginning) or you installed Rainmeter in portable mode. Portable mode is for experienced users and is not recommended. You should remove the portable install and install Rainmeter in normal mode. If you insist on using portable mode, you can install .rmskin packages by drag n dropping them onto SkinInstaller.exe found in the Rainmeter install directory. You may also choose that program in the Windows "open with" dialogue.
 
 # Deactivating parts of Mondtholomew
 
@@ -34,3 +34,10 @@ Read the [Using Rainmeter guide](https://docs.rainmeter.net/manual/getting-start
 
 Please refer to the sidebar on the right for more wiki articles. The [What? Why? How?](https://github.com/reisir/mondtholomew/wiki/What%3F-Why%3F-How%3F) page contains answers to frequently asked questions.
 
+# Getting help using Mondtholomew (and Rainmeter in general)
+
+Please first read this wiki. If the answer is not found or your issue is related to Rainmeter itself, join the [Rainmeter discord](https://discord.gg/rainmeter) and ask in the #help channel. I would prefer if you used this method of getting help, instead of opening an issue here on GitHub. 
+
+# Reporting bugs / making feature requests
+
+Open an issue here on GitHub and describe the bug and the steps to reproduce it. If you have a feature request, please describe the way you would want the feature to function and the reason why it should be added (eg. why it's useful).
