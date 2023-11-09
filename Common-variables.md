@@ -1,4 +1,4 @@
-## Changing the clock font
+# Changing the clock font
 
 If you just installed Mondtholomew, you can right click the clock and choose the last option. This is a one-time-use option.
 
@@ -6,11 +6,11 @@ If you just installed Mondtholomew, you can right click the clock and choose the
 
 The variable ClockFont can be changed back to Quicksand to revert this. You may use any font.
 
-## Changing the colors
+# Changing the colors
 
 Change `MainColor` and `AccentColor` in the variables file to an RGB color code. You can find the codes with a [color picker](https://goo.gl/search/color+picker).
 
-## 12h time
+# 12h time
 
 The time format is determined by `MeasureTimeFormat`.
 
@@ -24,13 +24,13 @@ MeasureTimeFormat=- %I : %M %p -
 
 You can read more about the available Formats in the [Rainmeter manual](https://docs.rainmeter.net/manual/measures/time/#Format)
 
-## Changing the clock language
+# Changing the clock language
 
 Change the `LanguageCode` from `Local` to any of the [valid locale codes](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c) to force the clock to use another language. `en-US` is American English.
 
 Note: the included fonts don't have great support for characters outside of the latin alphabet.
 
-## Removing parts of the clock
+# Removing parts of the clock
 
 The settings file has the format codes for each of the lines of the clock. 
 
