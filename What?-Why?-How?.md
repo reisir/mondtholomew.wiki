@@ -43,3 +43,9 @@ Install the [WebNowPlaying browser extension](https://wnp.keifufu.dev/extension/
 # How do I change `    ` ?
 
 Read the [Changing settings](https://github.com/reisir/mondtholomew/wiki/Changing-settings) guide.
+
+# How do I install Mondtholomew? 
+
+Please refer to the [Home](https://github.com/reisir/mondtholomew/wiki) page of the wiki.
+
+
