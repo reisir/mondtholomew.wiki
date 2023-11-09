@@ -2,15 +2,27 @@ Welcome to the Mondtholomew wiki!
 
 Use the sidebar to navigate topics
 
-# Installing Mondtholomew
+# Installing Mondtholomew using Meters on Demand
 
-1. Install [Rainmeter](https://www.rainmeter.net/)
+If you have the [Meters on Demand](https://github.com/meters-on-demand/cli) package manager installed, you may use the following command to install Mondtholomew:
 
-2. Get the newest .rmskin from [releases](https://github.com/reisir/mondtholomew/releases) 
+```
+mond install reisir/mondtholomew
+```
+
+# Installing Mondtholomew manually
+
+1. Install [Rainmeter](https://www.rainmeter.net/).
+
+2. Get the newest .rmskin from [releases](https://github.com/reisir/mondtholomew/releases) .
 
 ![image](https://user-images.githubusercontent.com/93496808/210018027-e1c0f16d-037f-4bc4-bf13-7f05090c9b93.png)
 
-3. Run the .rmskin installer
+3. Run the .rmskin installer.
+
+4. Read through the installer. If you do not deselect the "Load included layout" checkbox, Rainmeter will load the included Mondtholomew layout and override any other skins you had loaded. This does not remove the skins you had, just unloads them. If you do not have skins loaded or want to load the Mondtholomew layout, leave the checkbox selected.
+
+5. Click install.
 
 If double clicking the .rmskin file prompts you to select a program to open it with, you have either not installer Rainmeter (start from the beginning) or you installed Rainmeter in portable mode. Portable mode is for experienced users and is not recommended. You should remove the portable install and install Rainmeter in normal mode. If you insist on using portable mode, you can install .rmskin packages by drag n dropping them onto SkinInstaller.exe found in the Rainmeter install directory. You may also choose that program in the Windows "open with" dialogue.
 
