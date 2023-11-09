@@ -12,7 +12,7 @@ Use the sidebar to navigate topics
 
 3. Run the .rmskin installer
 
-If double clicking the .rmskin file prompts you to select a program to open it with, you have either not installer Rainmeter (start from the beginning) or you installed Rainmeter in portable mode. Portable mode is for experienced users and is not recommended. You should remove the portable install and install Rainmeter in normal mode. If you insist in using portable mode, you can install .rmskin packages by drag n dropping them onto SkinInstaller.exe found in the Rainmeter install directory.
+If double clicking the .rmskin file prompts you to select a program to open it with, you have either not installer Rainmeter (start from the beginning) or you installed Rainmeter in portable mode. Portable mode is for experienced users and is not recommended. You should remove the portable install and install Rainmeter in normal mode. If you insist on using portable mode, you can install .rmskin packages by drag n dropping them onto SkinInstaller.exe found in the Rainmeter install directory. You may also choose that program in the Windows "open with" dialogue.
 
 # Deactivating parts of Mondtholomew
 
