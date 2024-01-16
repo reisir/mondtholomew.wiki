@@ -10,6 +10,10 @@ The variable ClockFont can be changed back to Quicksand to revert this. You may 
 
 Change `MainColor` and `AccentColor` in the variables file to an RGB color code. You can find the codes with a [color picker](https://goo.gl/search/color+picker).
 
+# Size
+
+You can resize any Mondtholomew skin by putting your mouse on top of it and scrolling up or down.
+
 # 12h time
 
 The time format is determined by `MeasureTimeFormat`.
