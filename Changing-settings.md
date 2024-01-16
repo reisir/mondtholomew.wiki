@@ -21,3 +21,6 @@ Save the file (`ctrl + S`) then right click any Mondtholomew skin and choose "Re
 # Commonly changed settings
 
 See [Common variables](https://github.com/reisir/mondtholomew/wiki/Common-variables)
+
+You can also resize any Mondtholomew skin by putting your mouse on top of it and scrolling up or down.
+
