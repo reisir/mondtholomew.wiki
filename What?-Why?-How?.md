@@ -18,7 +18,6 @@ Mond uses yahoo weather which has been discontinued ages ago. Mondtholomew uses 
 
 Mond uses Anurati by default, but doesn't even include it. This leads people to a lot of confusion. Mondtholomew includes the font but doesn't use it by default. You may enable it by editing the settings.
 
-
 ### Resizing
 
 A great feature of the original, but kind of broken. Mond uses `[!WriteKeyValue]` and `[!Refresh]`, making the resizing lag a lot when scrolling. Mondtholomew fixes this with `[!SetVariable]` and `[!Update][!Redraw]`
@@ -35,6 +34,10 @@ Mond comes with a language file that has all names of weekdays etc. that the use
 ### Player
 
 Mondtholomew comes with WebNowPlaying out of the box, making it work with the [WebNowPlaying browser extension](https://wnp.keifufu.dev/extension/getting-started) and Spotify by default.
+
+# How do I make Mondtholomew smaller / larger?
+
+Put your cursor on top of the skin you want to resize and scroll.
 
 # How do I make the player detect music from the browser?
 
