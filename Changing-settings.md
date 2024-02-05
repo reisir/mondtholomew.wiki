@@ -26,9 +26,7 @@ Below are the most commonly changed Mondtholomew settings
 
 If you just installed Mondtholomew, you can right click the clock and choose the last option. This is a one-time-use option.
 
-![image](https://user-images.githubusercontent.com/93496808/230788307-a3531026-c70d-42a3-b98e-678ab30189f1.png)
-
-The variable ClockFont can be changed back to Quicksand to revert this. You may use any font.
+The variable ClockFont can be changed back to Quicksand to revert this. You may use any font that's installed on your computer. You can get font names from notepads font selector, or by double clicking the font file. You may also add fonts to just Mondtholomew by moving the font file into `@Resources\Fonts`.
 
 ## Changing the colors
 
