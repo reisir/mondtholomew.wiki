@@ -40,6 +40,14 @@ Mondtholomew comes with WebNowPlaying out of the box, making it work with the [W
 
 Install the [WebNowPlaying browser extension](https://wnp.keifufu.dev/extension/getting-started)
 
+# How do I make the player detect Spotify?
+
+Enable the `Show desktop overlay when using media keys` setting in Spotify settings. Please note that Spotify doesn't provide information about the progress (current position) of the song, just the title, artist and cover. This is because Spotify does not want you to use anything but their own app. You can use Spotify in your browser with the [WNP Extension](https://wnp.keifufu.dev/extension/getting-started) to get progress information too.
+
+# How do I deactivate `     `, I only want the clock?
+
+Read the [Using Rainmeter guide](https://docs.rainmeter.net/manual/getting-started/using-rainmeter/). Mondtholomew is made out of multiple skins, each of which can be unloaded or loaded independently.
+
 # How do I change `    ` ?
 
 Read the [Changing settings](https://github.com/reisir/mondtholomew/wiki/Changing-settings) guide.
